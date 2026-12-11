@@ -1,0 +1,149 @@
+/*
+* Student Name: John Haney
+* File Name: styles.css
+*/
+
+
+html {
+	height: 100%;
+	background-color: #2A7B9B;
+	background: linear-gradient(0deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(206, 237, 83, 1) 100%);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+body {
+	background: #ffffff66;
+}
+
+main {
+	
+	padding-left: 2em;
+	padding-right: 2em;
+}
+
+footer {
+	background: #000;
+}
+
+footer p {
+	color: #fff;
+	padding-left: 20px;
+	padding-top: 2px;
+	padding-bottom: 2px;
+}
+
+img {
+	height: 200px;
+	width: auto;
+}
+
+header {
+	background-color: #ccc;
+	padding-top: 0.8em;
+	padding-bottom: 0.8em;
+	padding-left: 0.3em;
+}
+
+nav {
+	background-color: #000;
+	padding-top: 1px;
+	padding-bottom: 1px;
+}
+
+nav ul li {
+	color: #fff;
+}
+
+nav a {
+	color: #fff;
+	margin-top: 2px;
+	margin-bottom: 2px;
+}
+
+nav a:visited {
+	color: #fff;
+}
+
+form {
+	width: 40%;
+}
+
+table {
+	border: 1px solid #000;
+	border-collapse: collapse;
+	width: 100%;
+}
+
+th, td {
+		border: 1px solid #000;
+		padding: 0.5%;
+	}
+
+th {
+	background-color: #000;
+	color: #fff;
+}
+
+tr {
+	background-color: #fff;
+}
+
+tr:nth-child(odd) {
+	background-color: #ccc;
+}
+
+.navlist {
+	padding-left: 10px;
+	padding-right: 10px;
+	list-style: none;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.navlist .mobile {
+	padding-left: 10px;
+	padding-right: 10px;
+	list-style: none;
+	text-align: center;
+	text-decoration: none;
+}
+
+#navbar {
+	margin-top: 0px;
+}
+
+.burgermenu {
+	float: left;
+	text-decoration: none;
+	padding-left: 0.5em;
+	padding-right: 94.1%;
+	background-color: #000;
+}
+
+.centerit {
+	text-align: center;
+}
+
+.tablet-desk {
+	display: none;
+}
+
+.mobile {
+	display: block;
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1015px), print {
+	.tablet-desk {
+		display: block;
+	}
+	
+	.mobile {
+		display: none;
+	}
+	
+	table {
+		width: 50%
+	}
+}

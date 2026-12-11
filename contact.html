@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+	Student Name: John Haney
+	File Name: contact.html
+-->
+
+<head>
+	<meta charset="UTF-8">
+	<link rel="stylesheet" href="css/styles.css">
+	
+	<!-- Search Engine Info -->
+	<title>Contact Me! - John's Digital Artistry</title>
+	<meta name="description" content="Contact Info Page">
+	<meta name="author" content="John Haney">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+<div id="container">
+	<!-- Header -->
+	<header>
+		<h1>John's Digital Artistry</h1>
+	</header>
+	<!-- Nav Element -->
+	<nav>
+		<div id="navbar">
+			<div class="mobile">
+				<a href="javascript:void(0);" class="burgermenu" onclick="openMenu()" title="Menu">☰</a>
+				<ul id="menuburger" class="navlist">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="pricing.html">Pricing</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+			
+			<div class="tablet-desk">
+				<ul class="navlist">
+					<li><a href="index.html">Home</a></li>
+					<li>|</li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li>|</li>
+					<li><a href="pricing.html">Pricing</a></li>
+					<li>|</li>
+					<li><a href="about.html">About</a></li>
+					<li>|</li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+			
+		</div>
+	</nav>
+	<!-- Main Element -->
+	<main>
+		<h1>Contact Me!</h1>
+		<p>Looking for a commission? Contact me at <a href="mailto:john.haney.2002@gmail.com">john.haney.2002@gmail.com</a> or use the form provided below!</p>
+		<br>
+		<form>
+			<fieldset>
+				<legend>My Information</legend>
+				<label for="name">My Name:</label>
+				<input type="text" id="name" name="name">
+				<label for="email">&nbsp; &nbsp; My Email:</label>
+				<input type="text" id="email" name="email">
+			</fieldset>
+			<fieldset>
+				<legend>Commission Details</legend>
+				<label>Commission Type</label><br>
+				<input type="radio" id="bust" name="commtype" value="Headshot Bust">
+				<label for="bust">Headshot Bust</label><br>
+				<input type="radio" id="full" name="commtype" value="Fullbody Character">
+				<label for="bust">Fullbody Character</label><br>
+				<input type="radio" id="comic" name="commtype" value="Sequence Comic">
+				<label for="bust">Sequence Comic</label><br>
+				<label for="detail">Detail Level</label><br>
+				<input name="detail" list="detail">
+				<datalist id="detail">
+					<option value="Sketch">
+					<option value="Lineart">
+					<option value="Flat Color">
+					<option value="Shaded Color">
+				</datalist>
+			</fieldset>
+			<fieldset>
+				<legend>Extras (Optional)</legend>
+				<input type="checkbox" id="extrachar" name="extrachar" value="Extra Characters">
+				<label for="extrachar">Extra Character(s)</label>
+				<input type="checkbox" id="altstyles" name="altstyles" value="Alternate Styles">
+				<label for="altstyles">
+			</fieldset>
+			<input type="submit">
+		</form>
+	</main>
+	<!-- Footer -->
+	<footer>
+	<p><i>&copy; Copyright 2026.</i></p>
+	</footer>
+</div>
+</body>
+<script src="scripts/script.js"></script>
+</html>
